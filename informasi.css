@@ -1,0 +1,148 @@
+
+.info-intro,
+.goals-info,
+.chosen-sdg {
+    width: 90%;
+    margin: 45px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(130, 90, 120, 0.08);
+}
+
+.info-label {
+    color: #b16e91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.info-intro h2,
+.goals-info h2,
+.chosen-sdg h2 {
+    color: #a85f82;
+    font-size: 31px;
+    margin: 8px 0 18px;
+}
+
+.info-intro p {
+    font-size: 17px;
+    text-align: justify;
+    margin-bottom: 16px;
+}
+
+.section-desc {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.goals-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.info-goal {
+    padding: 15px;
+    background: #fff5f7;
+    border-radius: 14px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-goal:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(130, 90, 120, 0.15);
+}
+
+.info-goal img {
+    width: 100%;
+    max-width: 150px;
+    display: block;
+    margin: auto;
+}
+
+.info-goal p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #65465f;
+    line-height: 1.4;
+    margin-top: 10px;
+}
+
+.chosen-content {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.chosen-content > img {
+    width: 230px;
+    max-width: 35%;
+    height: auto;
+}
+
+.chosen-content h3 {
+    color: #a85f82;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.chosen-content p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 900px) {
+    .goals-info-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .info-intro,
+    .goals-info,
+    .chosen-sdg {
+        padding: 28px 22px;
+        margin: 25px auto;
+    }
+
+    .info-intro h2,
+    .goals-info h2,
+    .chosen-sdg h2 {
+        font-size: 25px;
+    }
+
+    .info-intro p {
+        font-size: 15px;
+    }
+
+    .goals-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .info-goal {
+        padding: 10px;
+    }
+
+    .info-goal p {
+        font-size: 12px;
+    }
+
+    .chosen-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .chosen-content > img {
+        width: 180px;
+        max-width: 75%;
+    }
+
+    .chosen-content p {
+        font-size: 14px;
+    }
+}

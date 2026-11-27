@@ -1,0 +1,282 @@
+
+.cooperation-intro,
+.cooperation-section,
+.comparison-section {
+    width: 90%;
+    margin: 45px auto;
+    padding: 45px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(130, 90, 120, 0.08);
+}
+
+.cooperation-label {
+    color: #b16e91;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.cooperation-intro h1,
+.cooperation-section h2,
+.comparison-section h2 {
+    color: #a85f82;
+    font-size: 31px;
+    margin: 10px 0 18px;
+}
+
+.cooperation-intro h1 {
+    font-size: 36px;
+}
+
+.cooperation-intro p {
+    font-size: 17px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.cooperation-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.cooperation-heading p {
+    font-size: 15px;
+}
+
+.cooperation-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.cooperation-button {
+    padding: 15px 10px;
+    border: 2px solid #e9c9df;
+    border-radius: 12px;
+    background: #fff5f7;
+    color: #805675;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cooperation-button:hover,
+.cooperation-button.active {
+    background: #c77f98;
+    color: white;
+    border-color: #c77f98;
+    transform: translateY(-3px);
+}
+
+.cooperation-panel {
+    display: none;
+    padding: 30px;
+    border-radius: 17px;
+    background: #fff5f7;
+    animation: showPanel 0.4s ease;
+}
+
+.cooperation-panel.active {
+    display: block;
+}
+
+@keyframes showPanel {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel-number {
+    color: #c77f98;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.cooperation-panel h3 {
+    color: #a85f82;
+    font-size: 27px;
+    margin: 5px 0 15px;
+}
+
+.definition {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 22px;
+    line-height: 1.7;
+}
+
+.detail-box {
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 13px;
+    background: white;
+}
+
+.detail-box h4 {
+    color: #a85f82;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.detail-box p {
+    font-size: 15px;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+
+.detail-box p:last-child {
+    margin-bottom: 0;
+}
+
+.sdg-connection {
+    padding: 22px;
+    margin-top: 18px;
+    border-radius: 13px;
+    background: #e9d8ef;
+}
+
+.sdg-connection strong {
+    display: block;
+    color: #895b83;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.sdg-connection p {
+    font-size: 15px;
+    text-align: justify;
+}
+
+.comparison-table {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.comparison-table table {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+}
+
+.comparison-table th {
+    padding: 15px;
+    background: #e9c9df;
+    color: #65465f;
+    text-align: left;
+}
+
+.comparison-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f0dce7;
+    font-size: 14px;
+}
+
+.comparison-table tr:nth-child(even) {
+    background: #fff5f7;
+}
+
+.comparison-note {
+    margin-top: 20px;
+    padding: 18px;
+    background: #f8edf3;
+    border-radius: 12px;
+    font-size: 15px;
+    text-align: justify;
+}
+
+.cooperation-closing {
+    margin: 35px 5% 60px;
+    padding: 65px 10%;
+    text-align: center;
+    border-radius: 20px;
+    background: linear-gradient(120deg, #ead8ef, #f8dce8, #f8e9d5);
+}
+
+.cooperation-closing h2 {
+    color: #a85f82;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.cooperation-closing p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 16px;
+}
+
+@media (max-width: 800px) {
+    .cooperation-buttons {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .cooperation-intro,
+    .cooperation-section,
+    .comparison-section {
+        width: 92%;
+        padding: 28px 22px;
+        margin: 25px auto;
+    }
+
+    .cooperation-intro h1 {
+        font-size: 27px;
+    }
+
+    .cooperation-section h2,
+    .comparison-section h2 {
+        font-size: 24px;
+    }
+
+    .cooperation-intro p {
+        font-size: 15px;
+    }
+
+    .cooperation-buttons {
+        gap: 8px;
+    }
+
+    .cooperation-button {
+        padding: 12px 5px;
+        font-size: 14px;
+    }
+
+    .cooperation-panel {
+        padding: 20px;
+    }
+
+    .cooperation-panel h3 {
+        font-size: 23px;
+    }
+
+    .definition {
+        font-size: 15px;
+    }
+
+    .detail-box {
+        padding: 16px;
+    }
+
+    .detail-box p,
+    .sdg-connection p {
+        font-size: 14px;
+    }
+
+    .cooperation-closing {
+        padding: 45px 25px;
+    }
+
+    .cooperation-closing h2 {
+        font-size: 24px;
+    }
+}

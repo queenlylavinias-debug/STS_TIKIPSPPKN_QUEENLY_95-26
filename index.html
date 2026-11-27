@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDGs - Mewujudkan 17 Tujuan untuk Perubahan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="Header.png" alt="Header SDGs">
+</header>
+
+<div class="rapunzel-container">
+    <img src="Rapunzel.png" alt="Rapunzel" class="rapunzel">
+</div>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-link">
+        <img src="Home.png" alt="Home">
+    </a>
+
+    <div class="dropdown">
+        <a href="informasi.html" class="nav-link">
+            <img src="Informasi.png" alt="Informasi">
+        </a>
+        <div class="dropdown-content">
+            <a href="permasalahan.html"><img src="Permasalahan.png" alt="Permasalahan"></a>
+            <a href="keterkaitan.html"><img src="Keterkaitan.png" alt="Keterkaitan"></a>
+            <a href="hubungan.html"><img src="Hubungan.png" alt="Hubungan"></a>
+        </div>
+    </div>
+
+    <a href="ips.html" class="nav-link"><img src="Ips.png" alt="IPS"></a>
+    <a href="tentang.html" class="nav-link"><img src="Tentang.png" alt="Tentang Kami"></a>
+    <a href="daftar.html" class="nav-link"><img src="Daftar.png" alt="Daftar Pustaka"></a>
+</nav>
+
+<main>
+
+    <section class="welcome">
+        <div class="welcome-text">
+            <p class="small-title">SUSTAINABLE DEVELOPMENT GOALS</p>
+            <h1>Mewujudkan 17 Tujuan untuk Perubahan</h1>
+            <p>
+                Mengenal tujuan pembangunan berkelanjutan dan memahami
+                bagaimana kita dapat ikut berkontribusi untuk menciptakan
+                masa depan yang lebih baik.
+            </p>
+        </div>
+    </section>
+
+    <section class="about-sdgs">
+        <div class="section-heading">
+            <span class="section-label">MENGENAL SDGs</span>
+            <h2>Apa itu SDGs?</h2>
+        </div>
+        <p>
+            Sustainable Development Goals (SDGs) adalah 17 tujuan
+            pembangunan berkelanjutan yang disepakati oleh negara-negara
+            di dunia untuk menciptakan kehidupan yang lebih sejahtera,
+            adil, dan berkelanjutan hingga tahun 2030. SDGs mencakup
+            berbagai aspek kehidupan, mulai dari sosial, ekonomi,
+            hingga lingkungan.
+        </p>
+    </section>
+
+    <section class="background-sdgs">
+        <div class="section-heading">
+            <span class="section-label">SEJARAH SDGs</span>
+            <h2>Latar Belakang</h2>
+        </div>
+        <p>
+            Awal dari Sustainable Development Goals (SDGs) ini dimulai
+            dari Konferensi Tingkat Tinggi (KTT) Bumi di Rio de Janeiro,
+            Brasil, pada tahun 1992. KTT tersebut membahas pentingnya
+            pembangunan berkelanjutan melalui Agenda 21. Pada tahun 2000,
+            PBB kemudian membentuk Millennium Development Goals (MDGs)
+            yang berfokus pada kemiskinan, kesehatan, pendidikan, dan
+            kesetaraan gender. Namun, masih terdapat berbagai
+            permasalahan yang belum terselesaikan, terutama dalam bidang
+            lingkungan dan ketimpangan sosial. Oleh karena itu, pada
+            tahun 2015, PBB mengesahkan SDGs sebagai agenda pembangunan
+            global hingga tahun 2030, yang terdiri dari 17 tujuan
+            dan 169 target.
+        </p>
+    </section>
+
+    <section class="goals-section">
+        <div class="goals-heading">
+            <span class="section-label">17 TUJUAN GLOBAL</span>
+            <h2>Jenis-Jenis SDGs</h2>
+            <p>
+                Arahkan kursor ke setiap gambar untuk melihat
+                penjelasan dari masing-masing tujuan.
+            </p>
+        </div>
+
+        <div class="goals-slider">
+            <div class="goals-track" id="goalsTrack"></div>
+        </div>
+    </section>
+
+    <section class="closing">
+        <div class="closing-lanterns">
+            <img src="Lantern.png" alt="">
+            <img src="Lantern.png" alt="">
+            <img src="Lantern.png" alt="">
+        </div>
+
+        <h2>Perubahan Dimulai dari Kita</h2>
+        <p>
+            Setiap tindakan kecil dapat memberikan dampak besar.
+            Mari bersama-sama berkontribusi untuk menciptakan masa depan
+            yang lebih baik, adil, dan berkelanjutan.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Queenly 95/26</p>
+</footer>
+
+<script>
+    const goals = [
+        ["Tanpa Kemiskinan", "Mengakhiri kemiskinan dalam segala bentuk di mana pun."],
+        ["Tanpa Kelaparan", "Mengakhiri kelaparan, mencapai ketahanan pangan, dan meningkatkan gizi."],
+        ["Kehidupan Sehat dan Sejahtera", "Menjamin kehidupan yang sehat dan meningkatkan kesejahteraan semua orang."],
+        ["Pendidikan Berkualitas", "Menjamin pendidikan yang inklusif, adil, dan berkualitas bagi semua orang."],
+        ["Kesetaraan Gender", "Mencapai kesetaraan gender serta memberdayakan perempuan dan anak perempuan."],
+        ["Air Bersih dan Sanitasi Layak", "Menjamin ketersediaan air bersih dan sanitasi yang layak bagi semua orang."],
+        ["Energi Bersih dan Terjangkau", "Memastikan akses terhadap energi yang terjangkau, andal, dan berkelanjutan."],
+        ["Pekerjaan Layak dan Pertumbuhan Ekonomi", "Mendorong pertumbuhan ekonomi yang berkelanjutan dan pekerjaan layak."],
+        ["Industri, Inovasi, dan Infrastruktur", "Membangun infrastruktur yang tangguh serta mendorong inovasi dan industri berkelanjutan."],
+        ["Berkurangnya Kesenjangan", "Mengurangi kesenjangan di dalam dan antarnegara."],
+        ["Kota dan Permukiman Berkelanjutan", "Mewujudkan kota dan permukiman yang aman, inklusif, dan berkelanjutan."],
+        ["Konsumsi dan Produksi yang Bertanggung Jawab", "Mendorong pola konsumsi dan produksi yang berkelanjutan."],
+        ["Penanganan Perubahan Iklim", "Mengambil tindakan untuk mengatasi perubahan iklim dan dampaknya."],
+        ["Ekosistem Lautan", "Melestarikan dan memanfaatkan sumber daya laut secara berkelanjutan."],
+        ["Ekosistem Daratan", "Melindungi ekosistem darat dan menjaga keanekaragaman hayati."],
+        ["Perdamaian, Keadilan, dan Kelembagaan yang Tangguh", "Mendorong masyarakat yang damai, adil, dan inklusif."],
+        ["Kemitraan untuk Mencapai Tujuan", "Memperkuat kerja sama global untuk mencapai seluruh tujuan SDGs."]
+    ];
+
+    const track = document.getElementById("goalsTrack");
+
+    goals.forEach((goal, i) => {
+        const number = String(i + 1).padStart(2, "0");
+
+        track.innerHTML += `
+            <div class="goal-card">
+                <img src="TPB-SDGs-Goal-${number}-Indonesia-Standar.svg" alt="SDG ${i + 1}">
+                <div class="goal-info">
+                    <h3>${i + 1}. ${goal[0]}</h3>
+                    <p>${goal[1]}</p>
+                </div>
+            </div>
+        `;
+    });
+
+    const rapunzelContainer = document.querySelector(".rapunzel-container");
+    const rapunzelImage = document.querySelector(".rapunzel");
+
+    function moveRapunzel() {
+        const height = rapunzelImage.offsetHeight;
+        const movement = Math.min(0, -height + window.scrollY * 0.8);
+        rapunzelContainer.style.transform = `translateY(${movement}px)`;
+    }
+
+    rapunzelImage.addEventListener("load", moveRapunzel);
+    window.addEventListener("scroll", moveRapunzel);
+    window.addEventListener("resize", moveRapunzel);
+    moveRapunzel();
+
+    const closing = document.querySelector(".closing");
+
+    const lanternObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            closing.classList.toggle("lantern-night", entry.isIntersecting);
+        });
+    }, { threshold: 0.3 });
+
+    lanternObserver.observe(closing);
+
+    const slider = document.querySelector(".goals-slider");
+    let paused = false;
+
+    slider.addEventListener("mouseenter", () => paused = true);
+    slider.addEventListener("mouseleave", () => paused = false);
+    slider.addEventListener("touchstart", () => paused = true);
+    slider.addEventListener("touchend", () => paused = false);
+
+    function autoScroll() {
+        const end = slider.scrollWidth - slider.clientWidth;
+
+        if (!paused && slider.scrollLeft < end) {
+            slider.scrollLeft = Math.min(end, slider.scrollLeft + 0.45);
+        }
+
+        requestAnimationFrame(autoScroll);
+    }
+
+    autoScroll();
+</script>
+
+</body>
+</html>
